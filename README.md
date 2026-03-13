@@ -23,49 +23,23 @@ business insights. Passionate about transforming raw data into meaningful insigh
 
 # 🧰 Technical Skills
 
-## 📊 Data Analysis & BI
-## 🐍 Python & Libraries
-## 🤖 Machine Learning
-## 🧰 Tools
-
+## Programming  : Python(Pandas,Numpy,Matplotlib)
+## Database: SQL (Joins, Subqueries, Aggregations, Window Functions)
+## Data Engineering : Data Cleaning,nExploratory Data Analysis(EDA)
+## Data Visualization : Power BI, Matplotlib, Seaborn
+## Soft-Skills : Communication, Analytical Thinking, Collaboration, Problem-Solving 
+## Tools: Excel, Jupyter Notebook, Git
 ---
 
-# 📊 GitHub Insights
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github" width="80%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_GITHUB_USERNAME&theme=github" width="45%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github" width="45%" />
-</p>
-
----
-
-# 🔥 Weekly Activity
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=github-light&hide_border=true&area=true" width="95%">
-</p>
-
----
-
-# 🏆 GitHub Achievements
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=flat&column=7" />
-</p>
-
----
 
 # 📫 Connect With Me
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rathoremamta615@gmail.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mamta-rathore-063577316/)
 
 </div>
 
