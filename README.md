@@ -2,34 +2,78 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1500&color=9B59B6&center=true&vCenter=true&width=1000&lines=👋+Hi+I'm+Mamta+Rathore;📊+Aspiring+Data+Scientist;📈+Data+Analyst;💡+Turning+Data+Into+Insights" />
 
-### 📊 Data Analyst | SQL | Power BI | Excel | Python | Machine Learning  
+### 📊 Data Analyst | AI Engineer | Generative AI | LLMs | RAG | LangChain | FastAPI SQL | Power BI | Excel | Python | Machine Learning  
 
 </div>
 
 ---
 
-# 🚀 About Me
-** Aspiring Data Analyst with strong skills in Python, SQL, data analysis, and visualization. Experienced in
-performing data cleaning, exploratory data analysis, and building dashboards to generate actionable
-business insights. Passionate about transforming raw data into meaningful insights for decision-making. 
+# 👩‍💻 About Me
 
+I'm an **Aspiring AI Engineer and Data analyst** with a strong foundation in **Python, Generative AI,PowerBI , Machine laerning , Large Language Models (LLMs), LangChain, LangGraph, and FastAPI**.
 
-- 🎓 **Bachelor's in Computer Science**
-- 📊 Skilled in **Data Analysis, Dashboard Development & Data Cleaning**
-- 🧠 Hands-on experience with **Python, SQL, Power BI & Excel**
-- 🤖 Exploring **Machine Learning, Feature Engineering & Model Evaluation**
+I enjoy building intelligent AI applications that solve real-world business problems using **LLMs, AI agents, vector databases, and computer vision**. My current focus is designing scalable AI systems, enterprise knowledge assistants, and AI-powered automation solutions.
+
+- 🎓 B.Sc. in Computer Science
+- 📚 PGDM in Data Science & Applied AI
+- 🤖 Passionate about Generative AI & Agentic AI
+- 🚀 Currently building enterprise AI applications
+- 💡 Always learning new AI technologies
 
 ---
-### 🛠️ Tech Stack  
+# 🛠 Tech Stack
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange" />
+## 💻 Programming Languages
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
 </p>
 
+## 🤖 Generative AI
+
+<p>
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangChain-121D33?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LangGraph-5C2D91?style=for-the-badge"/>
+</p>
+
+## ⚙ Backend
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
+</p>
+
+## 🗄 Vector Databases
+
+<p>
+<img src="https://img.shields.io/badge/ChromaDB-7F52FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/HuggingFace_Embeddings-FFD21E?style=for-the-badge"/>
+</p>
+
+## 🧠 Machine Learning & Computer Vision
+
+<p>
+<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge"/>
+</p>
+
+## 🛠 Tools
+
+<p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+<img src="https://img.shields.io/badge/Cursor_AI-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+</p>
+
+---
 ---
 # 🧰 Technical Skills
 - Programming Languages             : Python, SQL
