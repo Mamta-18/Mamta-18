@@ -25,6 +25,7 @@ I enjoy building intelligent AI applications that solve real-world business prob
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
@@ -64,7 +65,7 @@ I enjoy building intelligent AI applications that solve real-world business prob
   <a href="https://medium.com/@rathoremamta615" target="_blank">
     <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
   </a>
-  <a href="https://mamtarathoreportfolio.lovable.app/" target="_blank">
+  <a href="https://mamtarathore-portfolio.netlify.app/" target="_blank">
     <img src="https://img.shields.io/badge/My%20Portfolio-FF4B8B?style=for-the-badge&logo=sparkfun&logoColor=white" />
   </a>
 </p>
