@@ -22,50 +22,19 @@ I enjoy building intelligent AI applications that solve real-world business prob
 
 ---
 # 🛠 Tech Stack
-
-## 💻 Programming Languages
-
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
-
-## 🤖 Generative AI
-
-<p>
 <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
 <img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LangChain-121D33?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/LangGraph-5C2D91?style=for-the-badge"/>
-</p>
-
-## ⚙ Backend
-
-<p>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge"/>
-</p>
-
-## 🗄 Vector Databases
-
-<p>
 <img src="https://img.shields.io/badge/ChromaDB-7F52FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/HuggingFace_Embeddings-FFD21E?style=for-the-badge"/>
-</p>
-
-## 🧠 Machine Learning & Computer Vision
-
-<p>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge"/>
-</p>
-
-## 🛠 Tools
-
-<p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
@@ -73,7 +42,6 @@ I enjoy building intelligent AI applications that solve real-world business prob
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
----
 ---
 # 🧰 Technical Skills
 - Programming Languages             : Python, SQL
