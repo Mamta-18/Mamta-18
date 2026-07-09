@@ -32,13 +32,15 @@ business insights. Passionate about transforming raw data into meaningful insigh
 
 ---
 # 🧰 Technical Skills
-
-- Programming        : Python(Pandas,Numpy,Matplotlib)
-- Database           : SQL (Joins, Subqueries, Aggregations, Window Functions)
-- Data Engineering   : Data Cleaning,nExploratory Data Analysis(EDA)
-- Data Visualization : Power BI, Matplotlib, Seaborn
+- Programming Languages             : Python, SQL
+- Generative AI                     : Large Language Models (OpenAI GPT, Gemini, Ollama), Prompt Engineering, Retrieval-Augmented Generation (RAG), Agentic AI, LangChain, LangGraph
+- Backend & APIs                    : FastAPI, REST APIs, Streamlit
+- Vector Databases & Embeddings     : ChromaDB, Hugging Face Embeddings, Sentence Transformers
+- Machine Learning & Computer Vision: Scikit-learn, YOLOv8, OpenCV, Pandas, NumPy
+- Databases                         : MySQL, PostgreSQL, SQLite
+- Tools                             : Git, GitHub, Jupyter Notebook, VS Code, Cursor AI
 - Soft-Skills        : Communication, Analytical Thinking, Collaboration, Problem-Solving 
-- Tools              : Excel, Jupyter Notebook, Git
+
 ---
 
 
