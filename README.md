@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1500&color=9B59B6&center=true&vCenter=true&width=1000&lines=👋+Hi+I'm+Mamta+Rathore;📊+Aspiring+Data+Scientist;📈+Data+Analyst;💡+Turning+Data+Into+Insights" />
 
-### 📊 Data Analyst | AI Engineer | Generative AI | LLMs | RAG | LangChain | FastAPI SQL | Power BI | Excel | Python | Machine Learning  
+### 📊 Data Analyst | AI Engineer | Generative AI | SQL | Power BI | Excel | Python | Machine Learning  
 
 </div>
 
@@ -33,22 +33,19 @@ I enjoy building intelligent AI applications that solve real-world business prob
 <img src="https://img.shields.io/badge/LangGraph-5C2D91?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/ChromaDB-7F52FF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
 <img src="https://img.shields.io/badge/YOLOv8-111111?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
-<img src="https://img.shields.io/badge/Cursor_AI-000000?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
 </p>
 
 ---
 # 🧰 Technical Skills
 - Programming Languages             : Python, SQL
-- Generative AI                     : Large Language Models (OpenAI GPT, Gemini, Ollama), Prompt Engineering, Retrieval-Augmented Generation (RAG), Agentic AI, LangChain, LangGraph
+- Generative AI                     : Large Language Models (OpenAI GPT, Gemini, Ollama), Prompt Engineering, Agentic AI, LangChain, LangGraph
 - Backend & APIs                    : FastAPI, REST APIs, Streamlit
-- Vector Databases & Embeddings     : ChromaDB, Hugging Face Embeddings, Sentence Transformers
 - Machine Learning & Computer Vision: Scikit-learn, YOLOv8, OpenCV, Pandas, NumPy
 - Databases                         : MySQL, PostgreSQL, SQLite
 - Tools                             : Git, GitHub, Jupyter Notebook, VS Code, Cursor AI
